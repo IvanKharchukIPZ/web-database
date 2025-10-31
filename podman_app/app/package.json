@@ -1,0 +1,13 @@
+{
+  "name": "podman-node-app",
+  "version": "1.0.0",
+  "description": "Node.js app for Podman example",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "pg": "^8.16.3"
+  }
+}
